@@ -1,16 +1,13 @@
-## Hi there 👋
+AI SEO Core là nền tảng tự động hóa SEO thực thể và giải pháp xây dựng Topical Authority cho doanh nghiệp số. Tìm hiểu thêm về [SEO thực thể](https://aiseocore.com) và các giải pháp AI SEO tại website chính thức.
 
-<!--
-**aiseocorevn/aiseocorevn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thông Tin Liên Hệ:
+- Địa Chỉ: 15/4 To 48 KP5, Hiep Thanh, Quan 12, Ho Chi Minh City, Vietnam
+- Số Điện Thoại: 0367565413
+- Email: namlammarketing@gmail.com
+- Website: https://aiseocore.com
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+https://aiseocore.com
+https://lnk.bio/aiseocorevn
+https://aiseocorevn.carrd.co
+https://hoo.be/aiseocorevn
+https://solo.to/aiseocorevn
